@@ -8,7 +8,7 @@ At Berea College, the student labor program is a core part of the educational ex
 
 **CS RolePath** is a human-centered computing project designed to make these labor pathways clearer, more equitable, and directly aligned with academic trajectories.
 
-This repository represents an early-stage implementation scaffold exported from Figma and is under active development.
+The app is live and under active development: what began as an early prototype has grown through several iterations into a working React application.
 
 ---
 
@@ -43,6 +43,18 @@ The prototype focuses on four core ideas:
 
 ---
 
+## ✨ Features
+
+* **Guided onboarding** – a short questionnaire (year, goals, interests and time available) that tailors which roles a student sees first
+* **Explore roles** – browse eight CS labor roles, from Teaching Assistant to UX Research & Design Assistant, with search and filters
+* **Role detail pages** – expectations, skills developed, and a prerequisite checklist that saves progress in the browser
+* **Saved roles** – bookmark roles and revisit them from a saved-roles drawer
+* **Side-by-side comparison** – compare roles directly instead of relying on rankings
+* **How to apply** – step-by-step guidance for applying through Handshake
+* **Light and dark themes**
+
+---
+
 ## 🧠 The Research & Design Process
 To ensure this solution actually addressed student friction points, I conducted extensive foundational UX research. You can view the comprehensive breakdowns in my **[Google Sites Case Study](https://sites.google.com/view/olorunpojuessangd335/final-blog-post)**, which includes:
 * Competitive Analysis
@@ -55,13 +67,15 @@ To ensure this solution actually addressed student friction points, I conducted 
 
 ---
 
-## Tech Stack (Current)
+## Tech Stack
 
+* React + TypeScript
 * Vite
-* TypeScript
-* HTML / CSS
-
-This stack reflects the initial export and will evolve as functionality is implemented.
+* Tailwind CSS
+* Radix UI components
+* Framer Motion (animation)
+* React Router
+* Deployed on Vercel
 
 ---
 
@@ -69,8 +83,9 @@ This stack reflects the initial export and will evolve as functionality is imple
 
 1. Clone the repository: `git clone https://github.com/olorunpojuessangd/csrolepath.git`
 2. Navigate to the directory: `cd csrolepath`
-3. Install dependencies: `npm install` *(change this depending on your language)*
-4. Run the app: `npm start` *(change this depending on your language)*
+3. Install dependencies: `npm install`
+4. Start the dev server: `npm run dev`, then open the local URL Vite prints
+5. Build for production: `npm run build`
 
 ---
 
@@ -78,12 +93,12 @@ This stack reflects the initial export and will evolve as functionality is imple
 
 Planned next steps include:
 
-* Implementing interactive onboarding logic
+* User accounts, so students can track how their interests change over time
+* Email updates when a matching position opens
 * Improving role comparison mechanics
 * Strengthening calls to action and next-step clarity
 * Conducting additional usability tests with a broader range of students
 * Iterating on the interface based on feedback
-* Preparing the application for deployment
 
 Development is actively continuing as an independent, open-source project.
 
